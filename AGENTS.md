@@ -11,7 +11,7 @@
 ### 開発環境
 
 - **フレームワーク**: Next.js App Router
-- **ローカルサーバー**: dev server が動いていなければ `npm run dev`（または `npm run dev:mock`）を起動する
+- **ローカルサーバー**: dev server が動いていなければ `npm run dev` を起動する
 - **プレビュー確認**: `http://localhost:3000` でブラウザ検証
 - **環境変数**: `.env.example` をコピーして `.env.local` を作成し、環境に応じた値を設定する
 

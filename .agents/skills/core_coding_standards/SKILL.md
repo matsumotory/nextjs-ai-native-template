@@ -17,7 +17,7 @@ ESLint 0 errors / 0 warnings をプロジェクトの **絶対的なコードク
 npm run lint        # 0 errors / 0 warnings
 npm run typecheck   # 型チェック
 npm run test        # Unit testsの全パス確認
-npm run test:e2e    # E2Eテストの全パス確認（特にUI文言変更時は必須）
+npm run test:e2e    # test:e2eを用意しているプロジェクトだけ。E2Eテストの全パス確認（特にUI文言変更時は必須）
 npm run build       # 大規模変更時
 ```
 
