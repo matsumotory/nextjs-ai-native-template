@@ -104,6 +104,7 @@ LLMが翻訳も意味理解もこなせる時代に、わざわざ英語で設�
 |---|---|
 | [AGENTS.md](AGENTS.md) | AIエージェントが従う基本ルール。コード標準、デュアルAI体制、品質基準を定めています |
 | [GEMINI.md](GEMINI.md) | AGENTS.md へのシンボリックリンク（Gemini用のエントリポイント） |
+| [CLAUDE.md](CLAUDE.md) | AGENTS.md を読み込む1行だけのファイル（Claude Code用のエントリポイント） |
 | [DEVELOPMENT.md](DEVELOPMENT.md) | SDD開発フロー、デュアルAIワークフロー、コンフリクト回避原則をまとめています |
 | [blueprint.md](blueprint.md) | 設計の青写真テンプレート（AI向けの仕様書として活用できます） |
 

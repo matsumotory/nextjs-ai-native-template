@@ -40,7 +40,7 @@ Antigravity上で5つの専門ロール（Architect, Specialist, Backend Enginee
 
 ## ブランチ戦略（Feature Branch Flow）
 
-コード変更は必ず feature ブランチで作業し、CIパス後にPRマージします。`main` への直接 push はドキュメントのみの変更に限り許容されます。
+コード変更は必ず feature ブランチで作業し、CIパス後にPRマージします。`main` への直接 push はドキュメントのみの変更に限り許容されます。マージには、途中のコミットを残すマージコミットを使います。squashとrebaseは使いません。
 
 ### ブランチ命名
 
