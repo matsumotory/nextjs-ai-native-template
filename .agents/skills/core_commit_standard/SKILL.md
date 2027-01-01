@@ -64,7 +64,7 @@ user onboarding and integrate them into the login screen.
 ```
 
 ## Agent Instructions
-When you are asked to commit changes, ALWAYS reference this skill and follow the format precisely. If committing multiple diverse changes, try to group them logically or use `feat(core)` / `chore(all)` if they span the entire project.
+When you are asked to commit changes, ALWAYS reference this skill and follow the format precisely. Put into one commit only changes that share one reason and can be reverted on their own. When the working tree holds changes with different reasons, stage and commit them separately. Use `feat(core)` / `chore(all)` only when a single change, made for a single reason, spans the entire project.
 
 **CRITICAL RULE FOR AI AGENTS (Jules):**
 All commit subjects and bodies MUST be written in **Japanese (日本語)**, regardless of the prompt language. The `<type>(<scope>)` prefix remains in English.
